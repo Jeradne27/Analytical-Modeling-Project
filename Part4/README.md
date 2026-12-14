@@ -3,9 +3,9 @@
 <h4 align = 'center'>Caitlyn Van and Jeraldine Rivas-Calderon</h4>
 <h5 style = "strong">Summary</h5>
 <p>This folder contains the following documents...</p>
-<p>  - Our final models inside our Colab file</p>
 <p>  - Our completed final presentation</p>
 <p>  - Our final research paper</p>
+<p>  - Our final project layers and roles</p>
 <h5 style = "strong">Steps to Run Our Project inside the Final_Report_Documents folders</h5>
 <p>  1. Download the file titled 'exports.csv' inside the dataset folder</p>
 <p>  2. Download a copy of our the completed project Colab file</p>
