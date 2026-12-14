@@ -6,7 +6,7 @@
 <p>  - Our final models inside our Colab file</p>
 <p>  - Our completed final presentation</p>
 <p>  - Our final research paper</p>
-<h5 style = "strong">Steps to Run Our Project</h5>
+<h5 style = "strong">Steps to Run Our Project inside the Final_Report_Documents folders</h5>
 <p>  1. Download the file titled 'exports.csv' inside the dataset folder</p>
 <p>  2. Download a copy of our the completed project Colab file</p>
 <p>  3. Upload the 'exports.csv' file to the files tab on the left side of the Colab menu</p>
